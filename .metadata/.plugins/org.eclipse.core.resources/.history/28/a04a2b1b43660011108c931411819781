@@ -1,0 +1,9 @@
+package com.Ex4.Repository;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import com.Ex4.Entity.User;
+
+public interface EmployeeRepository extends JpaRepository<Employee,Long>  {
+
+}

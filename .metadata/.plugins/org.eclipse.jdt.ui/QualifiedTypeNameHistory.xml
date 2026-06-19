@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<qualifiedTypeNameHistroy>
+    <fullyQualifiedTypeName name="jakarta.persistence.Entity"/>
+    <fullyQualifiedTypeName name="jakarta.persistence.Table"/>
+    <fullyQualifiedTypeName name="org.springframework.data.jpa.repository.JpaRepository"/>
+    <fullyQualifiedTypeName name="java.util.Optional"/>
+    <fullyQualifiedTypeName name="com.Ex4.Repository.EmployeeRepository"/>
+    <fullyQualifiedTypeName name="java.util.List"/>
+    <fullyQualifiedTypeName name="com.Ex4.Security.JwtFilter"/>
+    <fullyQualifiedTypeName name="com.Ex4.Service.EmployeeService"/>
+    <fullyQualifiedTypeName name="com.Ex4.Entity.Employee"/>
+    <fullyQualifiedTypeName name="com.Ex4.Repository.UserRepository"/>
+    <fullyQualifiedTypeName name="com.Ex4.Security.JwtUtil"/>
+    <fullyQualifiedTypeName name="com.Ex4.Entity.User"/>
+    <fullyQualifiedTypeName name="com.Ex4.dto.AuthRequest"/>
+    <fullyQualifiedTypeName name="com.Ex4.dto.AuthResponse"/>
+</qualifiedTypeNameHistroy>

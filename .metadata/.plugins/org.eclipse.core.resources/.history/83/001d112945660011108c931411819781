@@ -1,0 +1,5 @@
+package com.Ex4.Exception;
+
+public class GlobleExceptionHandler {
+
+}
